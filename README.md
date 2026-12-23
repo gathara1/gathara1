@@ -1,7 +1,7 @@
 # Hi, I'm gathara1 👋
 
 <p align="center">
-    <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fsilentfalcon"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fsilentfalcon&label=VISITORS&labelColor=%23697689&countColor=%2337d67a&style=flat&labelStyle=upper" /></a>
+    <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fgathara1"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fgathara1&label=VISITORS&labelColor=%23697689&countColor=%2337d67a&style=flat&labelStyle=upper" /></a>
     <div align="center">
     <h2> Welcome To My GitHub!⚡</h2>
 </p>
@@ -19,7 +19,7 @@
   <a href="https://github.com/gathara1/">
     <img src="https://img.shields.io/github/followers/gathara1?style=social" alt="GitHub Followers">
   </a>
-  <a href="mail.to: nappierbug@gmail.com">
+  <a href="mailto:nappierbug@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-blue" alt="Contact Me">
   </a>
     <br>
@@ -58,20 +58,35 @@ Hi there, I'm  nappier aka lycifer👋
       <img src="https://img.shields.io/badge/Parrot_OS-2E8E8F?style=for-the-badge&logo=parrot&color=000000" alt="Parrot OS" />
       <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&color=000000" alt="Kali Linux" />
       <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&color=000000" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Medium-000010?style=for-the-badge&logo=medium&logoColor=white" target="_blank" />
+      <img src="https://img.shields.io/badge/Medium-000010?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </div>
 </div>
 
 ---
 
+<!-- GitHub Stats Section -->
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gathara1&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&bg_color=0D1117&hide_border=true&border_radius=12" alt="gathara1's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gathara1&theme=transparent&hide_border=true&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=12" alt="gathara1's GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gathara1&layout=compact&langs_count=8&title_color=00D9FF&text_color=C9D1D9&bg_color=0D1117&hide_border=true&border_radius=12" alt="gathara1's Most Used Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gathara1&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=22F700&area=true&hide_border=true&radius=12&custom_title=gathara1's%20Activity%20Graph" alt="gathara1's Activity Graph" />
+</div>
+
+---
 
 <!-- Contact Section -->
 ## 📫 Connect with Me
-<
-  <a href="https://www.instagram.com/n?igsh=ZGUzMzM3NWJiOQ==">
-    <img src="https://img.shields.io/badge/Instagram-Connect-Red?logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-
+<a href="https://www.instagram.com/n?igsh=ZGUzMzM3NWJiOQ==">
+  <img src="https://img.shields.io/badge/Instagram-Connect-Red?logo=instagram&logoColor=white" alt="Instagram">
+</a>
 
 ---
 
